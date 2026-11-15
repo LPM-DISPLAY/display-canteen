@@ -183,7 +183,7 @@ Baik di **Halaman Live Status Pelanggan (Mobile)** maupun **Dashboard Kanban Kas
 ## 5. Layout, Elevation & Shapes
 
 - **Customer App (Mobile-First)**: Dirancang untuk viewport smartphone (`max-w-md mx-auto min-h-screen bg-[#F8FAFC]`), dengan *sticky top header* dan *sticky bottom cart / action bar*. Target sentuh minimal `44px × 44px`.
-- **Admin Dashboard (Desktop-First)**: Dirancang untuk layar kasir/laptop (`min-w-[1024px] max-w-[1440px] mx-auto bg-[#F8FAFC]`) dengan layout Kanban 4 kolom dan tabel analitik berdensitas tinggi.
+- **Admin Dashboard (Desktop-First)**: Dirancang untuk layar kasir/laptop (`min-w-[1024px] max-w-[1440px] mx-auto bg-[#F8FAFC]`) dengan layout Kanban 5 kolom dan tabel analitik berdensitas tinggi.
 - **Elevation**: Gunakan **1px solid border** (`border-slate-200`) dengan micro-shadow (`shadow-sm`). Untuk *Sticky Bottom Cart Bar*, gunakan `shadow-[0_4px_16px_-2px_rgba(0,87,184,0.08)]`.
 - **Corner Radius**: Buttons/Inputs `rounded-lg` (`8px`), Cards `rounded-xl` (`12px-16px`), Category Pills & Status Badges `rounded-full`.
 
@@ -191,15 +191,17 @@ Baik di **Halaman Live Status Pelanggan (Mobile)** maupun **Dashboard Kanban Kas
 
 ## 6. Component & Screen Reference Mapping (Stitch 1:1 Fidelity)
 
-Agent **wajib** menggunakan pendekatan **Pure Tailwind CSS (1:1 extraction)** dari file prototipe Google Stitch yang tersimpan di direktori `docs/stitch-designs/`. Jangan memasang UI component library berat (seperti Material UI, AntD, atau Chakra) yang dapat merusak keselarasan visual.
+Agent **wajib** menggunakan pendekatan **Pure Tailwind CSS (1:1 extraction)** dari file prototipe di direktori `docs/stitch-designs/`. Jangan memasang UI component library berat (seperti Material UI, AntD, atau Chakra) yang dapat merusak keselarasan visual.
 
-| Layar / Fitur | Target Route React | File Referensi HTML Stitch | File Referensi Visual (PNG) |
-| :--- | :--- | :--- | :--- |
-| **1. Customer Menu Catalog & Cart** | `/` | `docs/stitch-designs/screen-1-menu-mobile.html` | `docs/stitch-designs/screen-1-menu-mobile.png` |
-| **2. Checkout & Payment (Cash / QRIS Upload)** | `/checkout` & `/payment/:id` | `docs/stitch-designs/screen-2-payment-mobile.html` | `docs/stitch-designs/screen-2-payment-mobile.png` |
-| **3. Live Order Status & Queue Tracker** | `/status/:id` | `docs/stitch-designs/screen-3-status-mobile.html` | `docs/stitch-designs/screen-3-status-mobile.png` |
-| **4. Admin Order Kanban Dashboard** | `/admin` (atau `/admin/orders`) | `docs/stitch-designs/screen-4-admin-kanban-desktop.html` | `docs/stitch-designs/screen-4-admin-kanban-desktop.png` |
-| **5. Admin Sales Recap & CSV Export** | `/admin/reports` | `docs/stitch-designs/screen-5-sales-recap-desktop.html` | `docs/stitch-designs/screen-5-sales-recap-desktop.png` |
+| Layar / Fitur | Target Route React | File Referensi HTML | File Referensi Visual (PNG) | Stitch Screen ID (`project: 10927491898818491861`) |
+| :--- | :--- | :--- | :--- | :--- |
+| **0. Splash & Home Screen** | `/` | `docs/stitch-designs/screen-0-splash-mobile.html` | `docs/stitch-designs/screen-0-splash-mobile.png` | `a5f1fb3b9d63440ebdd26aa70ce33d23` |
+| **1. Roti Bakar Customizer & Cart** | `/menu` | `docs/stitch-designs/screen-1-menu-mobile.html` | `docs/stitch-designs/screen-1-menu-mobile.png` | `37fb4043783b4dac8c319e02e141f5e4` |
+| **2. Checkout & Payment (Cash / QRIS Upload)** | `/checkout` | `docs/stitch-designs/screen-2-payment-mobile.html` | `docs/stitch-designs/screen-2-payment-mobile.png` | `a79675fee2714807a685438ce17a7ae6` |
+| **3. Live Order Status & Queue Tracker** | `/orders/:id` | `docs/stitch-designs/screen-3-status-mobile.html` | `docs/stitch-designs/screen-3-status-mobile.png` | `550336b2f0da466a82ee4a9ab4e2fdab` |
+| **4. Admin Order Kanban Dashboard** | `/admin` | `docs/stitch-designs/screen-4-admin-kanban-desktop.html` | `docs/stitch-designs/screen-4-admin-kanban-desktop.png` | `88b6faf29d2742cf872133c3e21c1cb9` |
+| **5. Admin Sales Recap & CSV Export** | `/admin/reports` | `docs/stitch-designs/screen-5-sales-recap-desktop.html` | `docs/stitch-designs/screen-5-sales-recap-desktop.png` | `b94d671a42254e4c86ee95fc8efa19a7` |
+| **6. Public Live Queue TV Display** | `/queue` | `docs/stitch-designs/screen-6-public-queue-desktop.html` | `docs/stitch-designs/screen-6-public-queue-desktop.png` | `906a786f24e64f939be6265bfc654e63` |
 
 ---
 
